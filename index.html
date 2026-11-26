@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Abubakar Amjad | Front-End Developer Portfolio</title>
+<style>
+:root{--bg:#fafaf7;--surface:#fff;--text:#1b1f24;--muted:#5a636e;--accent:#0f6b5c;--accent-text:#fff;--border:#e2e2db;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1417;--surface:#171e23;--text:#eaeef0;--muted:#9aa5ae;--accent:#4fd1b5;--accent-text:#06231d;--border:#27323a}}
+:root[data-theme="dark"]{--bg:#0f1417;--surface:#171e23;--text:#eaeef0;--muted:#9aa5ae;--accent:#4fd1b5;--accent-text:#06231d;--border:#27323a}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--border);z-index:5}
+header.nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;height:56px;overflow-x:auto}
+.brand{font-weight:700;white-space:nowrap;color:var(--text);text-decoration:none}
+nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-size:.95rem;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.hero{padding:72px 0 56px}
+.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:.3em 0}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600;background:transparent;font:inherit;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--accent-text)}
+section{padding:48px 0;border-top:1px solid var(--border)}
+h2{font-size:1.6rem;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+.card h3{margin:0 0 6px;font-size:1.15rem}
+.meta{font-size:.9rem;color:var(--muted);margin:10px 0 0}
+.meta b{color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.tags li{font-size:.8rem;padding:3px 10px;border-radius:99px;border:1px solid var(--border);color:var(--muted)}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+ul.plain{padding-left:18px;margin:8px 0 0}
+.cv-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+.cv-frame{width:100%;height:560px;border:1px solid var(--border);border-radius:8px;margin-top:16px;background:var(--surface);display:none}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--border)}
+#msg{margin-top:10px;font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="#top">M. Abubakar Amjad</a>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div class="eyebrow">BSc Computer Science · University of Dundee</div>
+<h1>Hi, I’m Muhammad Abubakar Amjad.</h1>
+<p class="lead">An aspiring front-end developer building accessible, responsive interfaces and API-based web applications, from Dundee, Scotland.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">View my projects</a>
+<a class="btn" href="CV.pdf" download="Muhammad_Abubakar_Amjad_CV.pdf">Download my CV</a>
+<a class="btn" href="https://github.com/abubakaramjad75" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/m-abubakar-amjad" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About me</h2>
+<p class="sub">Professional identity and career aspirations</p>
+<div class="two">
+<div>
+<p>I’m a BSc Computer Science student at the University of Dundee (2025–2028) with a clear goal: a career in front-end web development. I’m comfortable with HTML, CSS and JavaScript, and my coursework covers web applications, HTTP and programming in several languages.</p>
+<p>I’m especially interested in accessible, responsive interfaces and in connecting user-facing features to API-based services. Before university I led a team and worked in security, which gave me a strong foundation in communication, responsibility and working with others.</p>
+</div>
+<div class="card"><h3>Where I’m heading</h3>
+<ul class="plain"><li>A front-end developer role or placement</li><li>Growing in jQuery, jQuery UI and front-end performance optimisation</li><li>Building interfaces that are accessible and work on every screen size</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Selected work, each with the technologies used and my role</p>
+<div class="grid">
+<article class="card"><h3>CampusPulse Dundee</h3>
+<p>A student campus companion app covering campus information, study spaces, QR check-ins, navigation and weather. It gave me a practical context for organising campus information and connecting user-facing features.</p>
+<p class="meta"><b>My role:</b> Worked on the student application.</p>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Web APIs</li></ul>
+<p class="meta"><a href="https://github.com/abubakaramjad75" target="_blank" rel="noopener">View on GitHub →</a></p></article>
+
+<article class="card"><h3>Python HTTP Server</h3>
+<p>Coursework exploring how HTTP requests are handled and how middleware fits into a server. It deepened my understanding of how the web works underneath the front end.</p>
+<p class="meta"><b>My role:</b> Implemented a Digest Authentication middleware component.</p>
+<ul class="tags"><li>Python</li><li>HTTP</li><li>Middleware</li></ul></article>
+
+<article class="card"><h3>OpenGL Construction Scene</h3>
+<p>Graphics coursework building an animated construction scene in 3D, with moving objects, interactive camera controls and lighting.</p>
+<p class="meta"><b>My role:</b> Modelling moving 3D objects, camera controls and lighting.</p>
+<ul class="tags"><li>C++</li><li>OpenGL</li></ul></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<p class="sub">Technical and transferable</p>
+<div class="two">
+<div class="card"><h3>Technical skills</h3>
+<p class="meta" style="margin-top:0"><b>Web</b></p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<p class="meta"><b>Programming</b></p><ul class="tags"><li>Python</li><li>C++</li><li>Java</li></ul>
+<p class="meta"><b>Tools</b></p><ul class="tags"><li>Git</li><li>GitHub</li></ul>
+<p class="meta"><b>Currently developing</b></p><ul class="tags"><li>jQuery</li><li>jQuery UI</li><li>Front-end performance optimisation</li></ul></div>
+<div class="card"><h3>Transferable skills</h3>
+<p><b>Leadership and team communication.</b> Team Lead at Top Quality Resource, coordinating and communicating with a team.</p>
+<p><b>Professional communication and responsibility.</b> Security Officer at Zain &amp; Zara Investments Ltd, where I built situational awareness and took responsibility for people and property.</p></div>
+</div>
+</section>
+
+<section id="cv">
+<h2>My CV</h2>
+<p class="sub">View it here or download a copy</p>
+<div class="cv-box">
+<div class="btns" style="margin-top:0">
+<a class="btn primary" href="CV.pdf" download="Muhammad_Abubakar_Amjad_CV.pdf">Download CV (PDF)</a>
+<button class="btn" id="toggle-cv" type="button">Preview CV on this page</button>
+</div>
+<iframe class="cv-frame" id="cv-frame" title="Muhammad Abubakar Amjad CV" src="CV.pdf"></iframe>
+</div>
+</section>
+
+<section id="contact">
+<h2>Get in touch</h2>
+<p class="sub">I’d love to hear about opportunities.</p>
+<div class="btns" style="margin-top:0">
+<a class="btn primary" href="mailto:mabubakaramjad75@gmail.com">mabubakaramjad75@gmail.com</a>
+<a class="btn" href="https://github.com/abubakaramjad75" target="_blank" rel="noopener">github.com/abubakaramjad75</a>
+<a class="btn" href="https://www.linkedin.com/in/m-abubakar-amjad" target="_blank" rel="noopener">linkedin.com/in/m-abubakar-amjad</a>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Muhammad Abubakar Amjad · Dundee, Scotland</div></footer>
+
+<script>
+var f=document.getElementById('cv-frame'),t=document.getElementById('toggle-cv'),shown=false;
+t.addEventListener('click',function(){shown=!shown;f.style.display=shown?'block':'none';t.textContent=shown?'Hide CV preview':'Preview CV on this page';});
+</script>
+</body>
+</html>
